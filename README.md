@@ -7,13 +7,13 @@
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- 💡 <em>Backend developer who ships features end to end, from the first commit to production, and keeps the servers they run on healthy.</em>
-- 🗺️ **Backend Developer at Potters Maps.** I build and run the Python backend (FastAPI + PostgreSQL) for a street-level mapping platform with **7M+ images**, shipping to production every week.
-- 🔒 Built the **automated privacy pipeline** that detects and blurs faces and license plates in street photos, with AI models running on GPU workers across multiple machines.
-- 🛠️ Built the team's **internal admin platform** from scratch (login, map view and data tools) for reviewing and managing imagery.
-- 🐳 Look after the **production Linux servers**: every service runs as its own Docker Compose microservice, with automated database backups.
+- 💡 <em>Backend engineer. I ship to production and keep it running.</em>
+- 🗺️ Backend @ **Potters Maps**: FastAPI + PostgreSQL behind a street-level mapping platform with **7M+ images**, shipping weekly.
+- 🔒 Built a **computer vision privacy pipeline** that detects and blurs faces and license plates on distributed GPU workers.
+- 🛠️ Built the **internal admin platform** from scratch: auth, map view and data tooling.
+- 🐧 **Sysadmin** for production: Linux servers, Docker Compose microservices, automated DB backups.
 - 📄 Published **[EduSync](https://doi.org/10.1109/AIMLA67915.2026.11522309)** at **IEEE AIMLA 2026**: local LLMs, signal processing and vision analytics on the edge.
-- 🎓 B.Tech in Electronics & Communication Engineering, Karunya Institute of Technology and Sciences (2022–2026) · ☁️ AWS Solutions Architect Associate course (2026)
+- 🎓 B.Tech in Electronics & Communication Engineering, Karunya Institute of Technology and Sciences (2022–2026) · ☁️ AWS Solutions Architect Associate (2026)
 - 📍 Chennai, India
 
 ## 🚀 Featured Work
@@ -59,82 +59,45 @@
 </p>
 
 ## 🛠️ Languages & Tools
-
-> ## Programming Languages
 <p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" title="Python" width="48" height="48" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" title="TypeScript" width="48" height="48" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript" width="48" height="48" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" title="C++" width="48" height="48" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" title="C" width="48" height="48" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bash/bash-original.svg" alt="Bash" title="Bash" width="48" height="48" />
-</p>
-
-> ## Backend & Databases
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" alt="FastAPI" title="FastAPI" width="48" height="48" />
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/flask/white" />
-    <img src="https://cdn.simpleicons.org/flask/black" alt="Flask" title="Flask" width="48" height="48" />
-  </picture>
-  <img src="https://cdn.simpleicons.org/pydantic" alt="Pydantic" title="Pydantic" width="48" height="48" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" title="PostgreSQL" width="48" height="48" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" title="Redis" width="48" height="48" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlite/sqlite-original.svg" alt="SQLite" title="SQLite" width="48" height="48" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/supabase/supabase-original.svg" alt="Supabase" title="Supabase" width="48" height="48" />
-</p>
-
-> ## AI / ML & Computer Vision
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" alt="PyTorch" title="PyTorch" width="48" height="48" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/opencv/opencv-original.svg" alt="OpenCV" title="OpenCV" width="48" height="48" />
-  <img src="https://cdn.simpleicons.org/ultralytics" alt="YOLO (Ultralytics)" title="YOLO (Ultralytics)" width="48" height="48" />
-  <img src="https://cdn.simpleicons.org/mediapipe" alt="MediaPipe" title="MediaPipe" width="48" height="48" />
-  <img src="https://cdn.simpleicons.org/nvidia" alt="CUDA (NVIDIA GPU)" title="CUDA (NVIDIA GPU)" width="48" height="48" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" alt="NumPy" title="NumPy" width="48" height="48" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jupyter/jupyter-original.svg" alt="Jupyter" title="Jupyter" width="48" height="48" />
-</p>
-
-> ## Frontend & Mobile
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" title="React" width="48" height="48" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/reactnative/reactnative-original.svg" alt="React Native" title="React Native" width="48" height="48" />
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/expo/white" />
-    <img src="https://cdn.simpleicons.org/expo/black" alt="Expo" title="Expo" width="48" height="48" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/nextdotjs/white" />
-    <img src="https://cdn.simpleicons.org/nextdotjs/black" alt="Next.js" title="Next.js" width="48" height="48" />
-  </picture>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" title="HTML5" width="48" height="48" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" title="CSS3" width="48" height="48" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/wasm/wasm-original.svg" alt="WebAssembly" title="WebAssembly" width="48" height="48" />
-</p>
-
-> ## DevOps & Cloud
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" title="Docker &amp; Docker Compose" width="48" height="48" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" title="Linux" width="48" height="48" />
-  <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" title="AWS (S3)" width="48" height="48" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/githubactions/githubactions-original.svg" alt="GitHub Actions" title="GitHub Actions" width="48" height="48" />
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/vercel/white" />
-    <img src="https://cdn.simpleicons.org/vercel/black" alt="Vercel" title="Vercel" width="48" height="48" />
-  </picture>
-</p>
-
-> ## Tools
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" title="Git" width="48" height="48" />
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/white" />
-    <img src="https://cdn.simpleicons.org/github/black" alt="GitHub" title="GitHub" width="48" height="48" />
-  </picture>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="VS Code" title="VS Code" width="48" height="48" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postman/postman-original.svg" alt="Postman" title="Postman" width="48" height="48" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/playwright/playwright-original.svg" alt="Playwright" title="Playwright" width="48" height="48" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg" alt="Figma" title="Figma" width="48" height="48" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" title="Python" width="36" height="36" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" title="TypeScript" width="36" height="36" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript" width="36" height="36" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" title="C++" width="36" height="36" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" title="C" width="36" height="36" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bash/bash-original.svg" alt="Bash" title="Bash" width="36" height="36" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" alt="FastAPI" title="FastAPI" width="36" height="36" />
+  <picture> <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/flask/white" /> <img src="https://cdn.simpleicons.org/flask/black" alt="Flask" title="Flask" width="36" height="36" /> </picture>
+  <img src="https://cdn.simpleicons.org/pydantic" alt="Pydantic" title="Pydantic" width="36" height="36" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" title="PostgreSQL" width="36" height="36" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" title="Redis" width="36" height="36" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlite/sqlite-original.svg" alt="SQLite" title="SQLite" width="36" height="36" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/supabase/supabase-original.svg" alt="Supabase" title="Supabase" width="36" height="36" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" alt="PyTorch" title="PyTorch" width="36" height="36" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/opencv/opencv-original.svg" alt="OpenCV" title="OpenCV" width="36" height="36" />
+  <img src="https://cdn.simpleicons.org/ultralytics" alt="YOLO (Ultralytics)" title="YOLO (Ultralytics)" width="36" height="36" />
+  <img src="https://cdn.simpleicons.org/mediapipe" alt="MediaPipe" title="MediaPipe" width="36" height="36" />
+  <img src="https://cdn.simpleicons.org/nvidia" alt="CUDA (NVIDIA GPU)" title="CUDA (NVIDIA GPU)" width="36" height="36" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" alt="NumPy" title="NumPy" width="36" height="36" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jupyter/jupyter-original.svg" alt="Jupyter" title="Jupyter" width="36" height="36" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" title="React" width="36" height="36" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/reactnative/reactnative-original.svg" alt="React Native" title="React Native" width="36" height="36" />
+  <picture> <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/expo/white" /> <img src="https://cdn.simpleicons.org/expo/black" alt="Expo" title="Expo" width="36" height="36" /> </picture>
+  <picture> <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/nextdotjs/white" /> <img src="https://cdn.simpleicons.org/nextdotjs/black" alt="Next.js" title="Next.js" width="36" height="36" /> </picture>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" title="HTML5" width="36" height="36" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" title="CSS3" width="36" height="36" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/wasm/wasm-original.svg" alt="WebAssembly" title="WebAssembly" width="36" height="36" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" title="Docker &amp; Docker Compose" width="36" height="36" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" title="Linux" width="36" height="36" />
+  <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" title="AWS (S3)" width="36" height="36" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/githubactions/githubactions-original.svg" alt="GitHub Actions" title="GitHub Actions" width="36" height="36" />
+  <picture> <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/vercel/white" /> <img src="https://cdn.simpleicons.org/vercel/black" alt="Vercel" title="Vercel" width="36" height="36" /> </picture>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" title="Git" width="36" height="36" />
+  <picture> <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/white" /> <img src="https://cdn.simpleicons.org/github/black" alt="GitHub" title="GitHub" width="36" height="36" /> </picture>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="VS Code" title="VS Code" width="36" height="36" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postman/postman-original.svg" alt="Postman" title="Postman" width="36" height="36" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/playwright/playwright-original.svg" alt="Playwright" title="Playwright" width="36" height="36" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg" alt="Figma" title="Figma" width="36" height="36" />
 </p>
 
 ## 🔗 Connect with Me
