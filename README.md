@@ -8,9 +8,9 @@
 
 ## 📌 About Me
 - 💡 <em>Backend engineer. I ship to production and keep it running.</em>
-- 🗺️ Backend @ **Potters Maps**: FastAPI + PostgreSQL behind a street-level mapping platform with **7M+ images**, shipping weekly.
-- 🔒 Built a **computer vision privacy pipeline** that detects and blurs faces and license plates on distributed GPU workers.
-- 🛠️ Built the **internal admin platform** from scratch: auth, map view and data tooling.
+- 🗺️ Backend @ **Potters Maps**: FastAPI + PostgreSQL behind a street-level mapping platform with **7M+ images**, shipping daily.
+- 🔒 Built a **computer vision privacy pipeline** that detects and blurs faces and license plates.
+- 🛠️ Built the **internal admin platform**: auth, map view and data tooling.
 - 🐧 **Sysadmin** for production: Linux servers, Docker Compose microservices, automated DB backups.
 - 📄 Published **[EduSync](https://doi.org/10.1109/AIMLA67915.2026.11522309)** at **IEEE AIMLA 2026**: local LLMs, signal processing and vision analytics on the edge.
 - 🎓 B.Tech in Electronics & Communication Engineering, Karunya Institute of Technology and Sciences (2022–2026) · ☁️ AWS Solutions Architect Associate (2026)
@@ -39,22 +39,10 @@
 
 ## 📊 GitHub Stats
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=triplejw&theme=github-dark&mode=dark" alt="Joshua JJ Wonder's GitHub stats" width="100%" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=triplejw&theme=github-dark-blue&hide_border=true&cache_seconds=86400" alt="Joshua JJ Wonder's GitHub streak" />
-</p>
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=triplejw&theme=github-dark&mode=dark" alt="Top languages" width="100%" />
-</p>
-
-<p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Triplejw/Triplejw/output/profile-night-rainbow.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Triplejw/Triplejw/output/profile-night-rainbow-animate.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Triplejw/Triplejw/output/profile-green-animate.svg" />
-    <img src="https://raw.githubusercontent.com/Triplejw/Triplejw/output/profile-night-rainbow.svg" alt="Joshua JJ Wonder's contributions as a 3D city" width="100%" />
+    <img src="https://raw.githubusercontent.com/Triplejw/Triplejw/output/profile-night-rainbow-animate.svg" alt="Joshua JJ Wonder's contributions as an animated 3D city" width="100%" />
   </picture>
 </p>
 
