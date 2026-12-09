@@ -14,7 +14,7 @@
 - 🐳 Look after the **production Linux servers**: every service runs as its own Docker Compose microservice, with automated database backups.
 - 📄 Published **[EduSync](https://doi.org/10.1109/AIMLA67915.2026.11522309)** at **IEEE AIMLA 2026**: local LLMs, signal processing and vision analytics on the edge.
 - 🎓 B.Tech in Electronics & Communication Engineering, Karunya Institute of Technology and Sciences (2022–2026) · ☁️ AWS Solutions Architect Associate course (2026)
-- 📍 Chennai, India · 🌐 [triplejw.in](https://triplejw.in)
+- 📍 Chennai, India
 
 ## 🚀 Featured Work
 
@@ -28,27 +28,11 @@
       <a href="https://doi.org/10.1109/AIMLA67915.2026.11522309">Read the IEEE paper →</a>
     </td>
     <td width="50%" valign="top">
-      <h3>🎛️ <a href="https://github.com/Triplejw/PulseMix">PulseMix</a></h3>
-      <strong>Audio workstation</strong><br /><br />
-      One C++ audio engine shared between real-time WebAssembly playback in the browser and native WAV export, with a React/TypeScript interface. Uses FastAPI and SQLite to save projects and is packaged with Docker. API and Playwright browser tests run in GitHub Actions.<br /><br />
-      <sub><code>C++</code> <code>WebAssembly</code> <code>React</code> <code>FastAPI</code> <code>Docker</code></sub><br /><br />
-      <a href="https://github.com/Triplejw/PulseMix">Explore the repo →</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
       <h3>🍦 <a href="https://github.com/Triplejw/cone-theory">Cone Theory</a></h3>
       <strong>Brand website · live</strong><br /><br />
       A responsive brand site built from Figma designs, with motion and accessibility support. CI runs in GitHub Actions and the site is deployed to Vercel on a custom domain.<br /><br />
       <sub><code>Next.js</code> <code>React</code> <code>TypeScript</code> <code>Vercel</code></sub><br /><br />
       <a href="https://conetheory.store">Visit conetheory.store →</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🚘 <a href="https://github.com/Triplejw/LicensePlate-Detection-YOLOv8">License Plate Detection</a></h3>
-      <strong>Real-time computer vision</strong><br /><br />
-      Real-time license plate detection with YOLOv8, trained on a custom Roboflow dataset, from labelling the data to detection on live video.<br /><br />
-      <sub><code>Python</code> <code>YOLOv8</code> <code>OpenCV</code> <code>Roboflow</code></sub><br /><br />
-      <a href="https://github.com/Triplejw/LicensePlate-Detection-YOLOv8">Explore the repo →</a>
     </td>
   </tr>
 </table>
